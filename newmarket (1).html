@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Newmarket Consulting — UAE Company Setup</title>
+  <meta name="description" content="Newmarket Consulting helps entrepreneurs and companies set up in UAE Freezones quickly and compliantly. Bilingual EN/FR." />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Tailwind config: subtle corporate palette (midnight, blue, gold)
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: '#0b1220',
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              600: '#1e40af', // primary blue
+              700: '#1d3a99',
+              900: '#0b164a',
+            },
+            gold: '#d4af37',
+          },
+          boxShadow: {
+            soft: '0 8px 30px rgba(0,0,0,.08)'
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; }
+    .container-nm { max-width: 1100px; }
+  </style>
+</head>
+<body class="bg-white text-slate-900">
+  <!-- ===== Top Bar ===== -->
+  <div class="bg-midnight text-white text-sm">
+    <div class="mx-auto container-nm px-4 py-2 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <!-- TODO: replace with your real phone/email -->
+        <a id="topPhone" href="#" class="hover:text-gold">+971 XX XXX XXXX</a>
+        <span class="opacity-40">•</span>
+        <a id="topEmail" href="#" class="hover:text-gold">contact@newmarket.ae</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <button id="btnEN" class="px-2 py-1 rounded hover:bg-white/10 aria-selected:bg-gold/20" aria-selected="true">EN</button>
+        <button id="btnFR" class="px-2 py-1 rounded hover:bg-white/10">FR</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Header / Nav ===== -->
+  <header class="border-b border-slate-200">
+    <div class="mx-auto container-nm px-4 py-4 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-brand-600 flex items-center justify-center text-white font-bold">NM</div>
+        <div class="leading-tight">
+          <div class="font-extrabold text-lg">Newmarket Consulting</div>
+          <div class="text-xs text-slate-500">UAE Company Setup</div>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#why" class="hover:text-brand-600">Why UAE</a>
+        <a href="#services" class="hover:text-brand-600">Services</a>
+        <a href="#about" class="hover:text-brand-600">About</a>
+        <a href="#contact" class="hover:text-brand-600">Contact</a>
+        <a id="lnInstagram" href="#" target="_blank" class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-slate-100 hover:bg-slate-200">Instagram</a>
+        <a id="lnLinkedIn" href="#" target="_blank" class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-slate-100 hover:bg-slate-200">LinkedIn</a>
+        <a href="#contact" class="px-4 py-2 rounded-xl text-white bg-brand-600 hover:bg-brand-700 shadow-soft">Start Now</a>
+      </nav>
+      <button id="burger" class="md:hidden p-2 rounded hover:bg-slate-100" aria-label="Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6"><path d="M3.75 5.25h16.5v1.5H3.75zm0 6h16.5v1.5H3.75zm0 6h16.5v1.5H3.75z"/></svg>
+      </button>
+    </div>
+    <div id="mobileNav" class="md:hidden hidden border-t border-slate-200">
+      <div class="mx-auto container-nm px-4 py-3 grid gap-2 text-sm">
+        <a href="#why" class="py-2">Why UAE</a>
+        <a href="#services" class="py-2">Services</a>
+        <a href="#about" class="py-2">About</a>
+        <a href="#contact" class="py-2">Contact</a>
+        <div class="flex gap-3 pt-2">
+          <a id="lnInstagramM" href="#" target="_blank" class="px-3 py-2 rounded-lg bg-slate-100">Instagram</a>
+          <a id="lnLinkedInM" href="#" target="_blank" class="px-3 py-2 rounded-lg bg-slate-100">LinkedIn</a>
+        </div>
+        <a href="#contact" class="mt-2 px-4 py-2 rounded-xl text-white bg-brand-600 hover:bg-brand-700 text-center">Start Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section id="top" class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-brand-900 via-midnight to-brand-700"></div>
+    <div class="relative mx-auto container-nm px-4 py-20 text-white">
+      <div class="max-w-3xl">
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight" data-en="Set Up Your UAE Company. Keep More of Your Profits." data-fr="Créez Votre Société aux Émirats. Conservez Plus de Bénéfices.">Set Up Your UAE Company. Keep More of Your Profits.</h1>
+        <p class="mt-5 text-lg md:text-xl text-white/90" data-en="We help entrepreneurs and companies establish a UAE Freezone business quickly and compliantly — with 0% personal income tax, low corporate tax, and a safe, business-friendly environment." data-fr="Nous aidons les entrepreneurs et entreprises à créer rapidement leur société en Freezone aux Émirats — avec 0% d’impôt sur le revenu, faible fiscalité sur les sociétés et un environnement sûr et favorable aux affaires.">We help entrepreneurs and companies establish a UAE Freezone business quickly and compliantly — with 0% personal income tax, low corporate tax, and a safe, business-friendly environment.</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#contact" class="px-6 py-3 rounded-xl bg-gold text-midnight font-semibold hover:opacity-95">Start Your Company Today</a>
+          <a href="#services" class="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/15">Our Services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Why UAE ===== -->
+  <section id="why" class="py-16 bg-white">
+    <div class="mx-auto container-nm px-4">
+      <h2 class="text-3xl font-extrabold mb-8" data-en="Why UAE" data-fr="Pourquoi les Émirats">Why UAE</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="space-y-4">
+          <div>
+            <h3 class="font-semibold" data-en="0% Personal Income Tax" data-fr="0% d’Impôt sur le Revenu">0% Personal Income Tax</h3>
+            <p class="text-slate-600" data-en="Keep more of what you earn." data-fr="Conservez vos gains.">Keep more of what you earn.</p>
+          </div>
+          <div>
+            <h3 class="font-semibold" data-en="Low Corporate Tax" data-fr="Faible Fiscalité sur les Sociétés">Low Corporate Tax</h3>
+            <p class="text-slate-600" data-en="Competitive rate starting at 9%." data-fr="Taux compétitif dès 9%.">Competitive rate starting at 9%.</p>
+          </div>
+          <div>
+            <h3 class="font-semibold" data-en="Global Banking Access" data-fr="Accès Bancaire International">Global Banking Access</h3>
+            <p class="text-slate-600" data-en="Operate internationally with ease." data-fr="Opérez facilement à l’international.">Operate internationally with ease.</p>
+          </div>
+          <div>
+            <h3 class="font-semibold" data-en="Safe & Stable Environment" data-fr="Environnement Sûr et Stable">Safe & Stable Environment</h3>
+            <p class="text-slate-600" data-en="Political and economic stability." data-fr="Stabilité politique et économique.">Political and economic stability.</p>
+          </div>
+        </div>
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-soft">
+          <h3 class="font-semibold mb-3" data-en="What you get with Newmarket" data-fr="Ce que vous obtenez avec Newmarket">What you get with Newmarket</h3>
+          <ul class="list-disc ml-5 space-y-2 text-slate-700">
+            <li data-en="Clear guidance on the right Freezone for your activity" data-fr="Conseils clairs sur la Freezone adaptée à votre activité">Clear guidance on the right Freezone for your activity</li>
+            <li data-en="Fast, compliant setup with transparent fees" data-fr="Mise en place rapide et conforme avec frais transparents">Fast, compliant setup with transparent fees</li>
+            <li data-en="Visa processing for investors and employees" data-fr="Gestion des visas pour investisseurs et employés">Visa processing for investors and employees</li>
+            <li data-en="Corporate Tax registration handled" data-fr="Enregistrement fiscal pris en charge">Corporate Tax registration handled</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section id="services" class="py-16 bg-slate-50">
+    <div class="mx-auto container-nm px-4">
+      <h2 class="text-3xl font-extrabold mb-10" data-en="Our Services" data-fr="Nos Services">Our Services</h2>
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-soft">
+          <h3 class="font-semibold mb-2" data-en="Freezone Company Setup" data-fr="Création d’Entreprise en Freezone">Freezone Company Setup</h3>
+          <p class="text-slate-600" data-en="Tailored to your needs and activity." data-fr="Adaptée à vos besoins et activité.">Tailored to your needs and activity.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-soft">
+          <h3 class="font-semibold mb-2" data-en="Visa Processing" data-fr="Gestion des Visas">Visa Processing</h3>
+          <p class="text-slate-600" data-en="Investor and employee visas handled." data-fr="Visas investisseur et employés.">Investor and employee visas handled.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-soft">
+          <h3 class="font-semibold mb-2" data-en="Corporate Tax Registration" data-fr="Enregistrement Fiscal">Corporate Tax Registration</h3>
+          <p class="text-slate-600" data-en="Stay fully compliant with UAE laws." data-fr="Restez en conformité avec la loi.">Stay fully compliant with UAE laws.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-soft">
+          <h3 class="font-semibold mb-2" data-en="Advisory & Guidance" data-fr="Conseils & Accompagnement">Advisory & Guidance</h3>
+          <p class="text-slate-600" data-en="From choosing your Freezone to starting operations." data-fr="Du choix de la Freezone au démarrage.">From choosing your Freezone to starting operations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="py-16 bg-white">
+    <div class="mx-auto container-nm px-4">
+      <div class="grid md:grid-cols-2 gap-10 items-start">
+        <div>
+          <h2 class="text-3xl font-extrabold mb-4" data-en="About Us" data-fr="À propos">About Us</h2>
+          <p class="text-slate-700 leading-relaxed" data-en="Newmarket Consulting is your partner for business setup in the UAE. We combine local expertise, international client experience, and a personalized approach to make your UAE launch fast, simple, and secure." data-fr="Newmarket Consulting est votre partenaire pour la création d’entreprise aux Émirats. Nous allions expertise locale, expérience internationale et approche personnalisée pour rendre votre installation rapide, simple et sécurisée.">Newmarket Consulting is your partner for business setup in the UAE. We combine local expertise, international client experience, and a personalized approach to make your UAE launch fast, simple, and secure.</p>
+        </div>
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-soft">
+          <h3 class="font-semibold mb-3" data-en="What to expect" data-fr="À quoi s’attendre">What to expect</h3>
+          <ul class="list-disc ml-5 space-y-2 text-slate-700">
+            <li data-en="Straightforward process with clear steps and timelines" data-fr="Processus clair avec étapes et délais précis">Straightforward process with clear steps and timelines</li>
+            <li data-en="Transparent, itemized fees — no surprises" data-fr="Frais transparents et détaillés — pas de surprises">Transparent, itemized fees — no surprises</li>
+            <li data-en="Bilingual support in English & French" data-fr="Accompagnement bilingue en anglais et français">Bilingual support in English & French</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="py-16 bg-slate-50">
+    <div class="mx-auto container-nm px-4">
+      <h2 class="text-3xl font-extrabold mb-8" data-en="Contact" data-fr="Contact">Contact</h2>
+      <div class="grid md:grid-cols-2 gap-8 items-start">
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-soft">
+          <form id="contactForm" class="grid gap-4">
+            <div class="grid gap-1">
+              <label class="text-sm text-slate-600" for="name" data-en="Your Name" data-fr="Votre nom">Your Name</label>
+              <input id="name" name="name" required class="px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-600" />
+            </div>
+            <div class="grid gap-1">
+              <label class="text-sm text-slate-600" for="email" data-en="Email" data-fr="Email">Email</label>
+              <input id="email" name="email" type="email" required class="px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-600" />
+            </div>
+            <div class="grid gap-1">
+              <label class="text-sm text-slate-600" for="message" data-en="Message" data-fr="Message">Message</label>
+              <textarea id="message" name="message" rows="5" required class="px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-600"></textarea>
+            </div>
+            <div class="flex flex-wrap gap-3 items-center">
+              <button type="submit" class="px-6 py-3 rounded-xl text-white bg-brand-600 hover:bg-brand-700">Send</button>
+              <a id="ctaWhatsApp" href="#" class="px-6 py-3 rounded-xl border border-slate-300 hover:bg-slate-100">WhatsApp</a>
+            </div>
+            <p class="text-xs text-slate-500" data-en="We usually reply within 1 business day." data-fr="Nous répondons généralement sous 24h ouvrées.">We usually reply within 1 business day.</p>
+          </form>
+        </div>
+        <div class="space-y-4">
+          <div>
+            <h3 class="font-semibold" data-en="Direct Contact" data-fr="Contact direct">Direct Contact</h3>
+            <p class="text-slate-700"><span class="font-medium">Email:</span> <a id="emailLink" href="#" class="text-brand-600 hover:underline">contact@newmarket.ae</a></p>
+            <p class="text-slate-700"><span class="font-medium">Phone:</span> <a id="phoneLink" href="#" class="text-brand-600 hover:underline">+971 XX XXX XXXX</a></p>
+          </div>
+          <div>
+            <h3 class="font-semibold" data-en="Social" data-fr="Réseaux sociaux">Social</h3>
+            <div class="flex gap-3">
+              <a id="ig2" href="#" target="_blank" class="px-3 py-2 rounded-lg bg-white border border-slate-200">Instagram</a>
+              <a id="li2" href="#" target="_blank" class="px-3 py-2 rounded-lg bg-white border border-slate-200">LinkedIn</a>
+            </div>
+          </div>
+          <div class="bg-white border border-slate-200 rounded-2xl p-6">
+            <h3 class="font-semibold mb-2" data-en="Free Consultation" data-fr="Consultation gratuite">Free Consultation</h3>
+            <p class="text-slate-700" data-en="Book a short call to assess the best Freezone and timeline for your case." data-fr="Réservez un court appel pour déterminer la Freezone et le délai adaptés à votre projet.">Book a short call to assess the best Freezone and timeline for your case.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="bg-midnight text-white">
+    <div class="mx-auto container-nm px-4 py-10 grid md:grid-cols-3 gap-8 items-start">
+      <div>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-gold text-midnight font-extrabold flex items-center justify-center">NM</div>
+          <div>
+            <div class="font-bold">Newmarket Consulting</div>
+            <div class="text-xs text-white/60">UAE Company Setup</div>
+          </div>
+        </div>
+        <p class="mt-4 text-white/70 text-sm" data-en="Operated by Newmarket LLC. © <span id='year'></span> All rights reserved." data-fr="Opéré par Newmarket LLC. © <span id='year2'></span> Tous droits réservés.">Operated by Newmarket LLC. © <span id="year3">2025</span> All rights reserved.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-3" data-en="Links" data-fr="Liens">Links</h4>
+        <ul class="space-y-1 text-white/80 text-sm">
+          <li><a href="#why" class="hover:text-gold">Why UAE</a></li>
+          <li><a href="#services" class="hover:text-gold">Services</a></li>
+          <li><a href="#about" class="hover:text-gold">About</a></li>
+          <li><a href="#contact" class="hover:text-gold">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-3" data-en="Stay in touch" data-fr="Restez en contact">Stay in touch</h4>
+        <div class="flex gap-3">
+          <a id="ig3" href="#" target="_blank" class="px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20">Instagram</a>
+          <a id="li3" href="#" target="_blank" class="px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Scripts ===== -->
+  <script>
+    // === Replace placeholders here with your real details ===
+    const LINKS = {
+      instagram: 'https://instagram.com/your_instagram', // https://www.instagram.com/newmarket.ae/
+      linkedin: 'https://www.linkedin.com/company/your_linkedin', // TODO
+      email: 'contact@newmarket.ae', // inquiry@newmarket.ae
+      phoneIntl: '+971XXXXXXXXX', // TODO e.g. +971585803780 (no spaces for links)
+      phoneNice: '+971 XX XXX XXXX', // display format
+      whatsapp: 'https://wa.me/971XXXXXXXXX' // +971585803780: wa.me with country code
+    };
+
+    // Inject links in all spots
+    const setHref = (id, href) => { const el = document.getElementById(id); if (el) el.href = href; };
+    setHref('lnInstagram', LINKS.instagram);
+    setHref('lnLinkedIn', LINKS.linkedin);
+    setHref('lnInstagramM', LINKS.instagram);
+    setHref('lnLinkedInM', LINKS.linkedin);
+    setHref('ig2', LINKS.instagram);
+    setHref('li2', LINKS.linkedin);
+    setHref('ig3', LINKS.instagram);
+    setHref('li3', LINKS.linkedin);
+    setHref('ctaWhatsApp', LINKS.whatsapp);
+    setHref('emailLink', `mailto:${LINKS.email}`);
+    setHref('phoneLink', `tel:${LINKS.phoneIntl}`);
+    setHref('topEmail', `mailto:${LINKS.email}`);
+    setHref('topPhone', `tel:${LINKS.phoneIntl}`);
+    // Update visible phone
+    const phoneEls = [document.getElementById('phoneLink'), document.getElementById('topPhone')];
+    phoneEls.forEach(el => { if (el) el.textContent = LINKS.phoneNice; });
+    const emailEls = [document.getElementById('emailLink'), document.getElementById('topEmail')];
+    emailEls.forEach(el => { if (el) el.textContent = LINKS.email; });
+
+    // Current year in footer (both EN/FR variants)
+    const year = new Date().getFullYear();
+    document.querySelectorAll('#year, #year2, #year3').forEach(n => n && (n.textContent = year));
+
+    // Mobile menu toggle
+    const burger = document.getElementById('burger');
+    const mobileNav = document.getElementById('mobileNav');
+    burger.addEventListener('click', () => mobileNav.classList.toggle('hidden'));
+
+    // Language toggle (EN default)
+    const btnEN = document.getElementById('btnEN');
+    const btnFR = document.getElementById('btnFR');
+    function setLang(lang) {
+      document.querySelectorAll('[data-en]').forEach(node => {
+        node.innerHTML = node.getAttribute(lang === 'fr' ? 'data-fr' : 'data-en');
+      });
+      // aria state
+      btnEN.setAttribute('aria-selected', lang === 'en');
+      btnFR.setAttribute('aria-selected', lang === 'fr');
+    }
+    btnEN.addEventListener('click', () => setLang('en'));
+    btnFR.addEventListener('click', () => setLang('fr'));
+
+    // Optional: switch language based on browser
+    const userLang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+    if (userLang.startsWith('fr')) setLang('fr');
+  </script>
+</body>
+</html>
